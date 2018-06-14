@@ -35,13 +35,13 @@ var methods = function() {
     params: 1,
     inputFormatter: [formatters.inputStakeTxFormatter]
   })
-  var queryProposals = new Method({
+  var list = new Method({
     name: "queryProposals",
     call: "cmt_queryProposals",
     params: 0
   })
 
-  return [propose, vote, queryProposals]
+  return [propose, vote, list]
 }
 
 var properties = function() {
